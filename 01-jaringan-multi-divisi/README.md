@@ -127,8 +127,3 @@ Pengujian dilakukan untuk memastikan router meneruskan paket antar-subnet. Pada 
 
 ---
 
-## 🔭 Rencana Pengembangan
-
-- Menerapkan **VLSM** agar alokasi alamat lebih efisien.
-- Mengganti topologi menjadi **VLAN + router-on-a-stick** (satu link trunk ke router).
-- Memberi hostname perangkat yang konsisten (misalnya `R-OFFICE`, `SW-IT`, `SW-HR`, `SW-FIN`) dan mengamankan akses konsol/VTY.
