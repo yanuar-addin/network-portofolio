@@ -26,4 +26,4 @@ Kumpulan proyek simulasi dan implementasi jaringan komputer yang saya kerjakan m
 
 ## 📬 Kontak
 
-- GitHub: [@ynxroot](https://github.com/ynxroot)
+- GitHub: [@ynxroot](https://github.com/yanuar-addin)
