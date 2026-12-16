@@ -117,6 +117,8 @@ Projek lab jaringan yang mensimulasikan **segmentasi VLAN** menggunakan 2 router
 📸 **Screenshot:**
 
 <!-- Paste screenshot di sini -->
+<img width="1773" height="251" alt="image" src="https://github.com/user-attachments/assets/c0d7ecdb-9b45-4052-814d-14986d25815d" />
+
 
 
 ### 2. Memberi IP Address pada Masing-masing VLAN
@@ -131,6 +133,8 @@ Projek lab jaringan yang mensimulasikan **segmentasi VLAN** menggunakan 2 router
 📸 **Screenshot:**
 
 <!-- Paste screenshot di sini -->
+<img width="606" height="159" alt="image" src="https://github.com/user-attachments/assets/60d25207-be77-4243-ba79-405af13c3aa5" />
+
 
 
 ### 3. DHCP Server per VLAN
@@ -143,6 +147,8 @@ Projek lab jaringan yang mensimulasikan **segmentasi VLAN** menggunakan 2 router
 📸 **Screenshot:**
 
 <!-- Paste screenshot di sini -->
+<img width="906" height="161" alt="image" src="https://github.com/user-attachments/assets/a91522f5-37c5-4828-be99-ef03622f9f21" />
+
 
 
 ### 4. Koneksi Internet (DHCP Client) & NAT
@@ -156,6 +162,10 @@ Projek lab jaringan yang mensimulasikan **segmentasi VLAN** menggunakan 2 router
 📸 **Screenshot:**
 
 <!-- Paste screenshot di sini -->
+<img width="884" height="165" alt="image" src="https://github.com/user-attachments/assets/731823cf-7cae-4a63-9866-80536fa67b06" />
+<img width="1523" height="168" alt="image" src="https://github.com/user-attachments/assets/7e49b774-ba8f-41ea-8f99-a21bcebd77bb" />
+
+
 
 
 ### Versi CLI (Terminal RouterOS) — Router 1
@@ -202,6 +212,8 @@ Di Router 2, port `ether1`, `ether2`, dan `ether3` dikelompokkan ke dalam satu *
 📸 **Screenshot:**
 
 <!-- Paste screenshot di sini -->
+<img width="1776" height="134" alt="image" src="https://github.com/user-attachments/assets/7b6facc4-65c5-43d7-acc7-16bbb58d0097" />
+
 
 
 ### 2. Memasukkan Port ke Bridge & Mengatur PVID
@@ -217,6 +229,8 @@ Di Router 2, port `ether1`, `ether2`, dan `ether3` dikelompokkan ke dalam satu *
 📸 **Screenshot:**
 
 <!-- Paste screenshot di sini -->
+<img width="1774" height="232" alt="image" src="https://github.com/user-attachments/assets/7c0029db-63a9-49c6-a1cc-38ea9b2ff342" />
+
 
 
 ### 3. Memetakan Tagged (Trunk) dan Untagged (Access)
@@ -231,6 +245,8 @@ Di Router 2, port `ether1`, `ether2`, dan `ether3` dikelompokkan ke dalam satu *
 📸 **Screenshot:**
 
 <!-- Paste screenshot di sini -->
+<img width="1774" height="222" alt="image" src="https://github.com/user-attachments/assets/22fd6958-08f6-40d3-9487-6002954aa26b" />
+
 
 
 ### 4. Mengaktifkan VLAN Filtering
@@ -242,6 +258,7 @@ Di Router 2, port `ether1`, `ether2`, dan `ether3` dikelompokkan ke dalam satu *
 📸 **Screenshot:**
 
 <!-- Paste screenshot di sini -->
+<img width="750" height="310" alt="image" src="https://github.com/user-attachments/assets/cfcdaf42-8b08-4b21-8bef-d01d1f9323d5" />
 
 
 ### Versi CLI (Terminal RouterOS) — Router 2
@@ -280,6 +297,8 @@ Hasil yang diharapkan: mendapat IP dalam subnet `172.16.10.x`.
 📸 **Screenshot:**
 
 <!-- Paste screenshot di sini -->
+<img width="664" height="510" alt="image" src="https://github.com/user-attachments/assets/cdb125bd-46eb-4b93-8f5b-5c0fca96c80f" />
+
 
 
 ### 2. PC2 (VLAN 20)
@@ -293,32 +312,27 @@ Hasil yang diharapkan: mendapat IP dalam subnet `172.16.20.x`.
 📸 **Screenshot:**
 
 <!-- Paste screenshot di sini -->
+<img width="654" height="508" alt="image" src="https://github.com/user-attachments/assets/1cf71200-e7b0-4dbb-b6b7-dbc6f795d84e" />
+
 
 
 ### 3. Uji Konektivitas
 
 ```text
-PC1> ping 172.16.10.1      # gateway VLAN 10
-PC1> ping 172.16.20.1      # gateway VLAN 20 (inter-VLAN routing)
-PC1> ping 8.8.8.8          # internet
+PC1> ping goole.com      
+PC2> ping goole.com                
 ```
 
 📸 **Screenshot:**
 
 <!-- Paste screenshot di sini -->
+<img width="662" height="512" alt="image" src="https://github.com/user-attachments/assets/0e61c2d5-5b47-44dc-a057-11131ace4fdb" />
+<img width="667" height="522" alt="image" src="https://github.com/user-attachments/assets/0325da53-f1f2-4db8-b455-09e173111fce" />
 
 
-### 4. Verifikasi di Router
 
-```routeros
-/ip dhcp-server lease print
-/interface bridge vlan print
-/interface bridge port print
-```
 
-📸 **Screenshot:**
 
-<!-- Paste screenshot di sini -->
 
 
 ---
