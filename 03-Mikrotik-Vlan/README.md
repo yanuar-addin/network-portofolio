@@ -51,6 +51,8 @@ Projek lab jaringan yang mensimulasikan **segmentasi VLAN** menggunakan 2 router
 ### Screenshot Topologi GNS3
 
 <!-- Paste screenshot topologi GNS3 di bawah ini -->
+<img width="1920" height="1047" alt="image" src="https://github.com/user-attachments/assets/dba14fe8-f233-4294-bb38-2fc098e6df80" />
+
 
 
 ### Diagram Logis
