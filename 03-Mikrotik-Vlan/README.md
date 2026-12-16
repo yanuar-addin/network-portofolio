@@ -50,10 +50,10 @@ Projek lab jaringan yang mensimulasikan **segmentasi VLAN** menggunakan 2 router
 
 ### Screenshot Topologi GNS3
 
-<!-- Paste screenshot topologi GNS3 di bawah ini -->
-<img width="1920" height="1047" alt="image" src="https://github.com/user-attachments/assets/dba14fe8-f233-4294-bb38-2fc098e6df80" />
-
-
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/dba14fe8-f233-4294-bb38-2fc098e6df80" alt="Topologi GNS3" width="900">
+  <br><em>Topologi GNS3</em>
+</p>
 
 ### Diagram Logis
 
@@ -116,10 +116,10 @@ Projek lab jaringan yang mensimulasikan **segmentasi VLAN** menggunakan 2 router
 
 📸 **Screenshot:**
 
-<!-- Paste screenshot di sini -->
-<img width="1773" height="251" alt="image" src="https://github.com/user-attachments/assets/c0d7ecdb-9b45-4052-814d-14986d25815d" />
-
-
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c0d7ecdb-9b45-4052-814d-14986d25815d" alt="Interface VLAN di Router 1" width="900">
+  <br><em>Interface VLAN di Router 1</em>
+</p>
 
 ### 2. Memberi IP Address pada Masing-masing VLAN
 
@@ -132,10 +132,10 @@ Projek lab jaringan yang mensimulasikan **segmentasi VLAN** menggunakan 2 router
 
 📸 **Screenshot:**
 
-<!-- Paste screenshot di sini -->
-<img width="606" height="159" alt="image" src="https://github.com/user-attachments/assets/60d25207-be77-4243-ba79-405af13c3aa5" />
-
-
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/60d25207-be77-4243-ba79-405af13c3aa5" alt="IP Address VLAN di Router 1" width="606">
+  <br><em>IP Address VLAN di Router 1</em>
+</p>
 
 ### 3. DHCP Server per VLAN
 
@@ -146,10 +146,10 @@ Projek lab jaringan yang mensimulasikan **segmentasi VLAN** menggunakan 2 router
 
 📸 **Screenshot:**
 
-<!-- Paste screenshot di sini -->
-<img width="906" height="161" alt="image" src="https://github.com/user-attachments/assets/a91522f5-37c5-4828-be99-ef03622f9f21" />
-
-
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a91522f5-37c5-4828-be99-ef03622f9f21" alt="DHCP Server di Router 1" width="800">
+  <br><em>DHCP Server di Router 1</em>
+</p>
 
 ### 4. Koneksi Internet (DHCP Client) & NAT
 
@@ -161,12 +161,15 @@ Projek lab jaringan yang mensimulasikan **segmentasi VLAN** menggunakan 2 router
 
 📸 **Screenshot:**
 
-<!-- Paste screenshot di sini -->
-<img width="884" height="165" alt="image" src="https://github.com/user-attachments/assets/731823cf-7cae-4a63-9866-80536fa67b06" />
-<img width="1523" height="168" alt="image" src="https://github.com/user-attachments/assets/7e49b774-ba8f-41ea-8f99-a21bcebd77bb" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/731823cf-7cae-4a63-9866-80536fa67b06" alt="DHCP Client di Router 1" width="800">
+  <br><em>DHCP Client di Router 1</em>
+</p>
 
-
-
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/7e49b774-ba8f-41ea-8f99-a21bcebd77bb" alt="NAT Masquerade di Router 1" width="900">
+  <br><em>NAT Masquerade di Router 1</em>
+</p>
 
 ### Versi CLI (Terminal RouterOS) — Router 1
 
@@ -211,10 +214,10 @@ Di Router 2, port `ether1`, `ether2`, dan `ether3` dikelompokkan ke dalam satu *
 
 📸 **Screenshot:**
 
-<!-- Paste screenshot di sini -->
-<img width="1776" height="134" alt="image" src="https://github.com/user-attachments/assets/7b6facc4-65c5-43d7-acc7-16bbb58d0097" />
-
-
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/7b6facc4-65c5-43d7-acc7-16bbb58d0097" alt="Bridge di Router 2" width="900">
+  <br><em>Bridge di Router 2</em>
+</p>
 
 ### 2. Memasukkan Port ke Bridge & Mengatur PVID
 
@@ -228,10 +231,10 @@ Di Router 2, port `ether1`, `ether2`, dan `ether3` dikelompokkan ke dalam satu *
 
 📸 **Screenshot:**
 
-<!-- Paste screenshot di sini -->
-<img width="1774" height="232" alt="image" src="https://github.com/user-attachments/assets/7c0029db-63a9-49c6-a1cc-38ea9b2ff342" />
-
-
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/7c0029db-63a9-49c6-a1cc-38ea9b2ff342" alt="Bridge Ports dan PVID di Router 2" width="900">
+  <br><em>Bridge Ports dan PVID di Router 2</em>
+</p>
 
 ### 3. Memetakan Tagged (Trunk) dan Untagged (Access)
 
@@ -244,10 +247,10 @@ Di Router 2, port `ether1`, `ether2`, dan `ether3` dikelompokkan ke dalam satu *
 
 📸 **Screenshot:**
 
-<!-- Paste screenshot di sini -->
-<img width="1774" height="222" alt="image" src="https://github.com/user-attachments/assets/22fd6958-08f6-40d3-9487-6002954aa26b" />
-
-
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/22fd6958-08f6-40d3-9487-6002954aa26b" alt="Bridge VLANs di Router 2" width="900">
+  <br><em>Bridge VLANs di Router 2</em>
+</p>
 
 ### 4. Mengaktifkan VLAN Filtering
 
@@ -257,9 +260,10 @@ Di Router 2, port `ether1`, `ether2`, dan `ether3` dikelompokkan ke dalam satu *
 
 📸 **Screenshot:**
 
-<!-- Paste screenshot di sini -->
-<img width="750" height="310" alt="image" src="https://github.com/user-attachments/assets/cfcdaf42-8b08-4b21-8bef-d01d1f9323d5" />
-
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/cfcdaf42-8b08-4b21-8bef-d01d1f9323d5" alt="VLAN Filtering pada Bridge" width="600">
+  <br><em>VLAN Filtering pada Bridge</em>
+</p>
 
 ### Versi CLI (Terminal RouterOS) — Router 2
 
@@ -296,10 +300,10 @@ Hasil yang diharapkan: mendapat IP dalam subnet `172.16.10.x`.
 
 📸 **Screenshot:**
 
-<!-- Paste screenshot di sini -->
-<img width="664" height="510" alt="image" src="https://github.com/user-attachments/assets/cdb125bd-46eb-4b93-8f5b-5c0fca96c80f" />
-
-
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/cdb125bd-46eb-4b93-8f5b-5c0fca96c80f" alt="PC1 mendapat IP dari DHCP VLAN 10" width="500">
+  <br><em>PC1 mendapat IP dari DHCP VLAN 10</em>
+</p>
 
 ### 2. PC2 (VLAN 20)
 
@@ -311,29 +315,26 @@ Hasil yang diharapkan: mendapat IP dalam subnet `172.16.20.x`.
 
 📸 **Screenshot:**
 
-<!-- Paste screenshot di sini -->
-<img width="654" height="508" alt="image" src="https://github.com/user-attachments/assets/1cf71200-e7b0-4dbb-b6b7-dbc6f795d84e" />
-
-
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/1cf71200-e7b0-4dbb-b6b7-dbc6f795d84e" alt="PC2 mendapat IP dari DHCP VLAN 20" width="500">
+  <br><em>PC2 mendapat IP dari DHCP VLAN 20</em>
+</p>
 
 ### 3. Uji Konektivitas
 
 ```text
-PC1> ping goole.com      
-PC2> ping goole.com                
+PC1> ping google.com
+PC2> ping google.com
 ```
 
 📸 **Screenshot:**
 
-<!-- Paste screenshot di sini -->
-<img width="662" height="512" alt="image" src="https://github.com/user-attachments/assets/0e61c2d5-5b47-44dc-a057-11131ace4fdb" />
-<img width="667" height="522" alt="image" src="https://github.com/user-attachments/assets/0325da53-f1f2-4db8-b455-09e173111fce" />
-
-
-
-
-
-
+<table align="center">
+  <tr>
+    <td align="center"><img src="https://github.com/user-attachments/assets/0e61c2d5-5b47-44dc-a057-11131ace4fdb" alt="Ping dari PC1" width="420"><br><em>Ping dari PC1</em></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/0325da53-f1f2-4db8-b455-09e173111fce" alt="Ping dari PC2" width="420"><br><em>Ping dari PC2</em></td>
+  </tr>
+</table>
 
 ---
 
