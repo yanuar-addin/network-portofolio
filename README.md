@@ -10,6 +10,7 @@ Kumpulan proyek simulasi dan implementasi jaringan komputer yang saya kerjakan m
 | :-: | :--- | :--- | :--- |
 | 1 | [Simulasi Topologi Jaringan Perkantoran Multi-Divisi](./01-jaringan-multi-divisi) | Perancangan jaringan LAN 3 divisi (IT, HR, Finance) dengan penerapan subnetting `/26` dan routing antar-subnetwork. | Cisco Packet Tracer |
 | 2 | [Implementasi MikroTik Hotspot & Sistem WiFi Voucheran](./02-mikrotik-hotspot-voucher) | Router gateway WiFi voucheran skala pemula: DHCP, NAT, Hotspot Server, dan billing voucher dengan Mikhmon. File konfigurasi `.rsc` tersedia. | GNS3, MikroTik CHR, Winbox, Mikhmon |
+| 3 | [VLAN Segmentation dengan MikroTik CHR (Bridge VLAN Filtering)](./03-mikrotik-vlan-segmentation) | Segmentasi jaringan menjadi VLAN 10 dan VLAN 20 dengan 2 router: Router 1 sebagai gateway (inter-VLAN routing, DHCP Server per VLAN, NAT) dan Router 2 sebagai switch distribusi dengan Bridge VLAN Filtering. | GNS3, MikroTik CHR, Winbox, VPCS |
 
 ---
 
@@ -17,12 +18,11 @@ Kumpulan proyek simulasi dan implementasi jaringan komputer yang saya kerjakan m
 
 - **Dasar jaringan**: subnetting (VLSM/CIDR), routing antar-subnet, DHCP, DNS, NAT
 - **MikroTik RouterOS**: bridge, DHCP client/server, firewall NAT, Hotspot, manajemen user dan hak akses
+- **VLAN & switching**: VLAN trunk/access port, Bridge VLAN Filtering, inter-VLAN routing (router-on-a-stick)
 - **Simulasi & dokumentasi**: topologi virtual di GNS3 dan Packet Tracer, dokumentasi teknis berbasis Markdown
 - **Billing hotspot**: integrasi Mikhmon (user profile, generate, dan cetak voucher)
 
 ---
-
-
 
 ## 📬 Kontak
 
