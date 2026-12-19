@@ -16,7 +16,6 @@ Proyek lab jaringan untuk membuktikan bagaimana **NAT masquerade tanpa `Out. Int
 5. [Pengujian](#pengujian)
 6. [Analisis](#analisis)
 7. [Kesimpulan](#kesimpulan)
-8. [Author](#author)
 
 ---
 
@@ -52,11 +51,10 @@ Proyek ini membuktikan celah tersebut, lalu memperbaikinya dengan mengisi `Out. 
      +-----------------------+       +-----------------------+
 ```
 
-**Screenshot topologi GNS3:**
-
-<!-- Ganti path gambar di bawah dengan screenshot kamu -->
-<img width="1920" height="1047" alt="image" src="https://github.com/user-attachments/assets/65929201-1f61-47e5-bdf5-e2ec63a0a448" />
-
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/65929201-1f61-47e5-bdf5-e2ec63a0a448" alt="Topologi GNS3" width="800"><br>
+  <em>Gambar 1. Topologi proyek di GNS3</em>
+</p>
 
 ---
 
@@ -85,6 +83,11 @@ Seluruh konfigurasi router dilakukan melalui **Winbox GUI**.
 - `192.168.30.1/24` pada interface `ether2` (Client)
 - `172.31.10.1/24` pada interface `ether3` (Server)
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/94febeda-67da-4ab2-ac10-1884d97d91f7" alt="IP Address Router 1" width="500"><br>
+  <em>Gambar 2. Konfigurasi IP Address pada Router 1</em>
+</p>
+
 **2. NAT Masquerade (konfigurasi rentan – Out. Interface kosong)**
 
 `IP → Firewall → tab NAT → +`
@@ -92,15 +95,26 @@ Seluruh konfigurasi router dilakukan melalui **Winbox GUI**.
 - Tab **General**: Chain = `srcnat` (**Out. Interface dikosongkan**)
 - Tab **Action**: Action = `masquerade`
 
-**Screenshot konfigurasi Router 1:**
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/d8071aed-97ef-43a9-8777-0b7d303c933d" alt="NAT Masquerade tab General" width="500"><br>
+  <em>Gambar 3. Rule NAT masquerade, Out. Interface dikosongkan</em>
+</p>
 
-![Konfigurasi Router 1](images/02-konfigurasi-r1.png)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c09c9e63-9c36-48b9-9c27-17b79220556d" alt="Daftar rule NAT" width="650"><br>
+  <em>Gambar 4. Daftar rule NAT pada Router 1</em>
+</p>
 
 ### B. Router 2 (Simulasi Server Terproteksi)
 
 **1. Memberikan IP Address Server**
 
 `IP → Addresses → +` lalu tambahkan `172.31.10.2/24` pada interface `ether1`.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/1e4d27a1-7379-41ca-9ba8-81ed1a35316c" alt="IP Address Router 2" width="500"><br>
+  <em>Gambar 5. Konfigurasi IP Address pada Router 2</em>
+</p>
 
 **2. Memasang Firewall Filter Proteksi Server**
 
@@ -109,13 +123,18 @@ Server dikonfigurasi untuk memblokir (*drop*) semua akses `input` yang tidak ber
 `IP → Firewall → tab Filter Rules → +`
 
 - Tab **General**: Chain = `input`
-- Tab **Advanced**: Src. Address = `!172.31.10.0/24` (artinya: selain IP segmen ini)
+- Tab **General**: Src. Address = `!172.31.10.0/24` (artinya: selain IP segmen ini)
 - Tab **Action**: Action = `drop`
-- *(Opsional)* Centang **Log** dan isi Log Prefix = `BLOCKED-TRAFFIC` untuk melihat paket yang diblokir
 
-**Screenshot konfigurasi Router 2:**
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/bc53ce67-d951-404f-81fc-70055057ea4e" alt="Filter Rule tab General" width="500"><br>
+  <em>Gambar 6. Rule filter input, Src. Address = !172.31.10.0/24</em>
+</p>
 
-![Konfigurasi Router 2](images/03-konfigurasi-r2.png)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/63c6916a-4d1e-4b3e-878c-8e01a900c9e5" alt="Daftar filter rule" width="650"><br>
+  <em>Gambar 7. Daftar filter rule pada Router 2</em>
+</p>
 
 ### C. Client (VPCS 1)
 
@@ -125,9 +144,10 @@ Buka console VPCS 1 di GNS3, lalu atur IP secara manual:
 ip 192.168.30.100 255.255.255.0 192.168.30.1
 ```
 
-**Screenshot konfigurasi client:**
-
-![Konfigurasi VPCS](images/04-konfigurasi-vpcs.png)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/9602cb9f-aa5c-43ec-a9fb-21e94144d5ae" alt="Konfigurasi VPCS" width="650"><br>
+  <em>Gambar 8. Konfigurasi IP pada VPCS 1</em>
+</p>
 
 ---
 
@@ -145,9 +165,10 @@ VPCS> ping 172.31.10.2
 
 **Penjelasan:** Karena Out. Interface pada NAT Router 1 dikosongkan, Router 1 meng-*masquerade* IP sumber VPCS (`192.168.30.100`) menjadi `172.31.10.1` saat menuju server. Firewall di Router 2 mengira traffic berasal dari IP lokalnya sendiri, sehingga aturan pemblokiran lolos.
 
-**Screenshot hasil ping (celah terbukti):**
-
-![Ping berhasil](images/05-ping-reply-celah.png)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/d01fc1bf-b02b-4f74-a1a0-7f58cb4344e1" alt="Ping berhasil" width="650"><br>
+  <em>Gambar 9. Ping REPLY, celah keamanan terbukti</em>
+</p>
 
 ### Pengujian 2 – Memperbaiki Konfigurasi NAT (Solusi Aman)
 
@@ -157,9 +178,15 @@ Di Winbox Router 1: `IP → Firewall → tab NAT`
 2. Pada tab **General**, isi **Out. Interface = `ether1`** (interface ke arah ISP/Internet).
 3. Klik **OK**.
 
-**Screenshot perbaikan NAT:**
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/5297cb3f-7e80-4a0f-8eb7-af0ebc0715cb" alt="NAT dengan Out. Interface ether1" width="500"><br>
+  <em>Gambar 10. Rule NAT dengan Out. Interface = ether1</em>
+</p>
 
-![Perbaikan NAT](images/06-perbaikan-nat.png)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/95ab9d17-8536-4bd4-bc73-9da11a3af36e" alt="Daftar NAT setelah perbaikan" width="650"><br>
+  <em>Gambar 11. Daftar rule NAT setelah diperbaiki</em>
+</p>
 
 Ulangi ping dari VPCS 1:
 
@@ -171,13 +198,10 @@ VPCS> ping 172.31.10.2
 
 **Penjelasan:** Karena NAT hanya berlaku untuk `ether1` (WAN), paket dari VPCS menuju server tetap membawa IP aslinya (`192.168.30.100`). Firewall Filter di Router 2 mendeteksi IP dari luar subnet lokal dan berhasil memblokirnya.
 
-**Screenshot hasil ping (setelah perbaikan):**
-
-![Ping timeout](images/07-ping-timeout-aman.png)
-
-**Screenshot log firewall di Router 2 (`BLOCKED-TRAFFIC`, opsional):**
-
-![Log firewall](images/08-log-firewall-blocked.png)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/2cfa1ec6-311c-4813-af52-6a33e5967e7f" alt="Ping timeout" width="650"><br>
+  <em>Gambar 12. Ping Request Timed Out, server aman</em>
+</p>
 
 ---
 
@@ -195,30 +219,3 @@ VPCS> ping 172.31.10.2
 1. NAT masquerade tanpa Out. Interface adalah **miskonfigurasi umum** yang dapat melemahkan firewall di belakangnya.
 2. Selalu batasi aturan masquerade pada interface WAN.
 3. Firewall berbasis source address tidak boleh diandalkan sendirian; kombinasikan dengan segmentasi (misalnya aturan `forward`) dan prinsip *least privilege*.
-
----
-
-## Author
-
-**M. Yanuar Imam Addin**
-Teknik Informatika · Network Engineering
-
-<!-- Tambahkan link GitHub / LinkedIn kamu di sini -->
-
----
-
-## Struktur Repository (Disarankan)
-
-```
-.
-├── README.md
-└── images/
-    ├── 01-topologi-gns3.png
-    ├── 02-konfigurasi-r1.png
-    ├── 03-konfigurasi-r2.png
-    ├── 04-konfigurasi-vpcs.png
-    ├── 05-ping-reply-celah.png
-    ├── 06-perbaikan-nat.png
-    ├── 07-ping-timeout-aman.png
-    └── 08-log-firewall-blocked.png
-```
