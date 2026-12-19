@@ -55,8 +55,8 @@ Proyek ini membuktikan celah tersebut, lalu memperbaikinya dengan mengisi `Out. 
 **Screenshot topologi GNS3:**
 
 <!-- Ganti path gambar di bawah dengan screenshot kamu -->
-![Topologi GNS3](<img width="1920" height="1047" alt="image" src="https://github.com/user-attachments/assets/65929201-1f61-47e5-bdf5-e2ec63a0a448" />
-)
+<img width="1920" height="1047" alt="image" src="https://github.com/user-attachments/assets/65929201-1f61-47e5-bdf5-e2ec63a0a448" />
+
 
 ---
 
